@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "static-server",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["/private/tmp/claude-501/-Users-mikhailfilimonov-Desktop-Portfolio-Code/fa1fcd74-0ed2-4a94-8fd3-ae8cab610be4/scratchpad/serve.py"],
+      "port": 5500
+    }
+  ]
+}
